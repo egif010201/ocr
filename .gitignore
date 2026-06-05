@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.pnpm-store/
+
+# Go
+backend/api
+backend/bin/
+backend/tmp/
+*.test
+*.out
+
+# Docker / data
+data/
+uploads/
+pgdata/
+
+# Tesseract test artefacts
+*.tiff
+*.tif
